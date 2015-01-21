@@ -23,12 +23,21 @@ EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDat
 
 
 ## #Modifications to C# file
-As a result of Composer run enumeration options would be filled. When coming first time, options would be commented. next, required comments can be removed, and subsequent runs will preserve that choice.  
+As a result of Composer run enumeration options would be filled. When coming first time, options would be commented. 
 
     [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
     public enum MeetingTypeEnum
     {
         //PreHearing = 7,
         //Hearing = 8,
+        //SD = 5,
+    }
+
+Next, required comments can be removed, and subsequent runs will preserve that choice.  
+    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
+    public enum MeetingTypeEnum
+    {
+        PreHearing = 7,
+        Hearing = 8,
         //SD = 5,
     }
