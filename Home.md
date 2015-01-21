@@ -15,8 +15,11 @@ With a custom attribute, enums can be marked up with a select statement, that al
     }
 
 You should also define EnumSqlSelect elsewhere in your C# code. 
+ 
 
-  [System.AttributeUsage(AttributeTargets.Enum)]
+
+
+   [System.AttributeUsage(AttributeTargets.Enum)]
     public class EnumSqlSelectAttribute : Attribute
     {
         private string _selectSQL;
