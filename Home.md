@@ -1,4 +1,4 @@
-# Welcome to the EnumComposer wiki!
+# Welcome to the EnumComposer !
 
 This is a small console application that allows to update enum definitions in C# code by query SQL server database.
 
