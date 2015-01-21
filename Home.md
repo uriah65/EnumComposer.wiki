@@ -17,10 +17,11 @@ With a custom attribute, enums can be marked up with a select statement, that al
 Note, that SELECT statement can have WHERE clause that can be used to control scope.
 
 ## Calling EnumComposer from command line
-Composer is called as a console application as shown below. Application will connect to sql server using integrated security.
+Composer is called as a console application as shown below. 
 
 EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDatabase
 
+Where arguments are input file path (-i Enums.cs), output file path (-o Enums.cs), name of the SQL Server (-s SqlServerName) and name of the SQL Server Database (-d SqlServerDatabase). Composer will connect to sql server using integrated security and will execute queries defined by EnumSqlSelect attributes. (Watch for SQL injection)
 
 ##Modifications to C# file
 As a result of Composer run enumeration options would be filled. When coming first time, options would be commented. 
