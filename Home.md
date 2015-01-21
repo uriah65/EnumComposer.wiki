@@ -34,6 +34,7 @@ As a result of Composer run enumeration options would be filled. When coming fir
     }
 
 Next, required comments can be removed, and subsequent runs will preserve that choice.  
+
     [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
     public enum MeetingTypeEnum
     {
