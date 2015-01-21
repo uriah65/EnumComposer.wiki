@@ -6,7 +6,7 @@ Interesting feature of the Composer are commented options in the enumeration. Su
  
 
 ## Preparing C# code
-With a custom attribute, enums can be marked up with a select statement, that allows fetch enumeration options values and names. SELECT should return two fields, - integer and a string, - that will be used to fill up enumeration body. Note, that SELECT statement can have WHERE clause that can be used to control scope.
+With a custom attribute, enums can be marked up with a select statement, that allows fetch enumeration options values and names. SELECT should return two fields, - integer and a string, - that will be used to fill up enumeration body.
 
     [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
     public enum MeetingTypeEnum
@@ -14,7 +14,7 @@ With a custom attribute, enums can be marked up with a select statement, that al
 
     }
 
-
+Note, that SELECT statement can have WHERE clause that can be used to control scope.
 
 ## Calling EnumComposer from command line
 Composer is called as a console application as shown below. Application will connect to sql server using integrated security.
