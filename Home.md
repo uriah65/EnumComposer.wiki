@@ -14,12 +14,17 @@ With a custom attribute, enums can be marked up with a select statement, that al
   
     }
 
-You should also define EnumSqlSelect elsewhere in your C# code. 
+Note, that SELECT statement can have WHERE clause that can be used to control scope.
+You should also define simple EnumSqlSelect attribute elsewhere in your C# code. 
  
 
+    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+    public enum AwayTypeEnum
+    {
+  
+    }
 
-
-   [System.AttributeUsage(AttributeTargets.Enum)]
+    [System.AttributeUsage(AttributeTargets.Enum)]
     public class EnumSqlSelectAttribute : Attribute
     {
         private string _selectSQL;
@@ -30,7 +35,7 @@ You should also define EnumSqlSelect elsewhere in your C# code.
     }
 
 
-Note, that SELECT statement can have WHERE clause that can be used to control scope.
+
 
 ## Calling EnumComposer from command line
 Composer is called as a console application as shown below. 
