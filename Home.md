@@ -23,7 +23,6 @@ You should also define EnumSqlSelect elsewhere in your C# code.
     public class EnumSqlSelectAttribute : Attribute
     {
         private string _selectSQL;
-
         public EnumSqlSelectAttribute(string selectSQL)
         {
             _selectSQL = selectSQL;
