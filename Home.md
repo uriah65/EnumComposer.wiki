@@ -7,11 +7,10 @@ To reduces pollution of C# code with unnecessary definitions EnumComposer preser
 ## Preparing C# code
 With a custom attribute, enums can be marked up with a select statement, that allows fetch enumeration options values and names. SELECT should return two fields, - integer and a string, - that will be used to fill up enumeration body.
 
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
-    public enum MeetingTypeEnum
-    {
-
-    }
+   [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+   public enum AwayTypeEnum
+   {
+   }
 
 Note, that SELECT statement can have WHERE clause that can be used to control scope.
 
@@ -25,20 +24,40 @@ Where arguments are input file path (-i Enums.cs), output file path (-o Enums.cs
 ##Modifications to C# file
 As a result of Composer execution enumeration options would be auto filled. After the first run, options would be commented. 
 
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
-    public enum MeetingTypeEnum
+    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+    public enum AwayTypeEnum
     {
-        //PreHearing = 7,
-        //Hearing = 8,
-        //SD = 5,
+        //MediationFaceToFace = 2,
+        //MediationPhone = 3,
+        //Administrative = 4,
+        //Vacation = 5,
+        //WritingDay = 6,
+        //Training = 22,
+        //Seminar = 23,
+        //NotAvailable = 24,
+        //SickDays = 39,
+        //Holiday = 42,
+        //ExternalEvent = 43,
+        //OldHoliday = 41,
+        //ReligiousHoliday = 46
     }
 
 Next, required comments can be removed, and subsequent composer executions will preserve that choice.  
 
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
-    public enum MeetingTypeEnum
+   [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+    public enum AwayTypeEnum
     {
-        PreHearing = 7,
-        Hearing = 8,
-        //SD = 5,
+        //MediationFaceToFace = 2,
+        //MediationPhone = 3,
+        //Administrative = 4,
+        Vacation = 5,
+        //WritingDay = 6,
+        //Training = 22,
+        //Seminar = 23,
+        //NotAvailable = 24,
+        SickDays = 39,
+        Holiday = 42,
+        //ExternalEvent = 43,
+        OldHoliday = 41,
+        ReligiousHoliday = 46
     }
