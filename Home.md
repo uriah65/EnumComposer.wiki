@@ -18,12 +18,7 @@ Note, that SELECT statement can have WHERE clause that can be used to control sc
 You should also define simple EnumSqlSelect attribute elsewhere in your C# code. 
  
 
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
-    public enum AwayTypeEnum
-    {
-  
-    }
-
+    
     [System.AttributeUsage(AttributeTargets.Enum)]
     public class EnumSqlSelectAttribute : Attribute
     {
