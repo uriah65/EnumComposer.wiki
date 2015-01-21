@@ -11,7 +11,7 @@ With a custom attribute, enums can be marked up with a select statement, that al
     [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
     public enum MeetingTypeEnum
     {
-// options would be filled in the first update 
+
     }
 
 
