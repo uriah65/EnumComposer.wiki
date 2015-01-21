@@ -33,7 +33,7 @@ You should also define simple EnumSqlSelect attribute elsewhere in your C# code.
 
 
 ## Calling EnumComposer from command line
-Composer is called as a console application as shown below. 
+Composer is called as below. 
 
 
 
