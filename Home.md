@@ -8,13 +8,23 @@ To reduces pollution of C# code with unnecessary definitions EnumComposer preser
 With a custom attribute, enums can be marked up with a select statement, that allows fetch enumeration options values and names. SELECT should return two fields, - integer and a string, - that will be used to fill up enumeration body.
    
 
-
-
-   [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
-   public enum AwayTypeEnum
-   {
-
-   }
+    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+    public enum AwayTypeEnum
+    {
+        //MediationFaceToFace = 2,
+        //MediationPhone = 3,
+        //Administrative = 4,
+        //Vacation = 5,
+        //WritingDay = 6,
+        //Training = 22,
+        //Seminar = 23,
+        //NotAvailable = 24,
+        //SickDays = 39,
+        //Holiday = 42,
+        //ExternalEvent = 43,
+        //OldHoliday = 41,
+        //ReligiousHoliday = 46
+    }
 
 
 
