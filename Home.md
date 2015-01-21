@@ -30,7 +30,6 @@ You should also define EnumSqlSelect elsewhere in your C# code.
     }
 
 
-
 Note, that SELECT statement can have WHERE clause that can be used to control scope.
 
 ## Calling EnumComposer from command line
