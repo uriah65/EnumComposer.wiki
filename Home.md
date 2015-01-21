@@ -45,6 +45,10 @@ As a result of Composer execution enumeration options would be auto filled. Afte
 
 Next, required comments can be removed, and subsequent composer executions will preserve that choice.  
 
+
+
+
+
    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
     public enum AwayTypeEnum
     {
