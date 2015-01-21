@@ -22,7 +22,7 @@ Composer is called as a console application as shown below. Application will con
 EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDatabase
 
 
-## #Modifications to C# file
+##Modifications to C# file
 As a result of Composer run enumeration options would be filled. When coming first time, options would be commented. 
 
     [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
