@@ -35,7 +35,13 @@ You should also define simple EnumSqlSelect attribute elsewhere in your C# code.
 ## Calling EnumComposer from command line
 Composer is called as a console application as shown below. 
 
+
+
+
 EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDatabase
+
+
+
 
 Where arguments are input file path (-i Enums.cs), output file path (-o Enums.cs), name of the SQL Server (-s SqlServerName) and name of the SQL Server Database (-d SqlServerDatabase). Composer will connect to sql server using integrated security and will execute queries defined by EnumSqlSelect attributes. (Watch for SQL injection)
 
