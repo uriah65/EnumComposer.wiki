@@ -10,6 +10,7 @@ With a custom attribute, enums can be marked up with a select statement, that al
    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
    public enum AwayTypeEnum
    {
+
    }
 
 Note, that SELECT statement can have WHERE clause that can be used to control scope.
