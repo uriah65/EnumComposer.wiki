@@ -24,7 +24,7 @@ EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDat
 Where arguments are input file path (-i Enums.cs), output file path (-o Enums.cs), name of the SQL Server (-s SqlServerName) and name of the SQL Server Database (-d SqlServerDatabase). Composer will connect to sql server using integrated security and will execute queries defined by EnumSqlSelect attributes. (Watch for SQL injection)
 
 ##Modifications to C# file
-As a result of Composer run enumeration options would be filled. When coming first time, options would be commented. 
+As a result of Composer execution enumeration options would be auto filled. After the first run, options would be commented. 
 
     [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
     public enum MeetingTypeEnum
@@ -34,7 +34,7 @@ As a result of Composer run enumeration options would be filled. When coming fir
         //SD = 5,
     }
 
-Next, required comments can be removed, and subsequent runs will preserve that choice.  
+Next, required comments can be removed, and subsequent composer executions will preserve that choice.  
 
     [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_MeetingType")]
     public enum MeetingTypeEnum
