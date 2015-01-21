@@ -2,7 +2,7 @@
 
 This is a console application that allows to update enums definitions in C# code by query a SQL Server tables. An enumeration can be associated with a SQL SELECT statement which will define it's options.
 
-To reduces pollution of C# code with unnecessary definitions EnumComposer preserves commented options of the enumeration. Look-up tables could be large, and not all options are used in the code at the moment. Commented options will be honored by EnumComposer.
+To reduce pollution of C# code with unnecessary definitions EnumComposer preserves commented options of the enumeration. Look-up tables could be large, and not all options are used in the code at the moment. Commented options will be honored by EnumComposer.
  
 ## Preparing C# code
 With a custom attribute, enums can be marked up with a select statement, that allows fetch enumeration options values and names. SELECT should return two fields, - integer and a string, - that will be used to fill up enumeration body.
