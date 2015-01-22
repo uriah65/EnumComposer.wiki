@@ -15,17 +15,15 @@ With a custom attribute, enums can be marked up with a select statement, that al
     }
 
 Note, that SELECT statement can have WHERE clause that can be used to control scope.
-You should also define simple EnumSqlSelect attribute elsewhere in your C# code. 
+You should also define simple 'empty' EnumSqlSelect attribute elsewhere in your C# code. 
  
 
     
     [System.AttributeUsage(AttributeTargets.Enum)]
     public class EnumSqlSelectAttribute : Attribute
     {
-        private string _selectSQL;
         public EnumSqlSelectAttribute(string selectSQL)
         {
-            _selectSQL = selectSQL;
         }
     }
 
