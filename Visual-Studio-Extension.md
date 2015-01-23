@@ -42,9 +42,20 @@ namespace ConsoleApplication1
 }
 
 
-After executing 
+After executing EnumComposer, Weekdays enumeration should be updated as shown:
 
-
+        [EnumSqlCnn("FakeSqlServer", "FakeDb")]
+        [EnumSqlSelect("SELECT id, name FROM T_Weekdays")]
+        public enum Weekdays
+        {
+		//Sunday=1,
+		//Monday=2,
+		//Tuesday=3,
+		//Vacation=4,
+		//Wednesday=5,
+		//Thursday=6,
+		//Friday=7,
+         }
 
 ***
 
