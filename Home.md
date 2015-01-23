@@ -53,6 +53,7 @@ When using EnumComposer as console, the name of the SQL server and the name of t
     }
 
 
+When EnumComposer is used as Visual Studio Package, EnumSqlCnn attribute must be used on the first enumeration.
 
 ## Calling EnumComposer as a console application
 Composer is called as below:
