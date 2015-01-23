@@ -33,7 +33,17 @@ Using this attribute, enums can be marked up with a SELECT statement, that will 
     }
 
 Note, that SELECT statement may have WHERE clause that can be used to control values scope.
-When using EnumComposer as console, the name of the SQL server and the name of the database can be provided in the command line.
+
+When using EnumComposer as console, the name of the SQL server and the name of the database can be provided in the command line. Alternately, another simple attribute can be used to provide this information
+
+
+    [AttributeUsage(AttributeTargets.Enum)]
+    public class EnumSqlCnnAttribute : Attribute
+    {
+        public EnumSqlCnnAttribute(string sqlServer, string sqlDatabase)
+        {
+        }
+    }
 
 
 
