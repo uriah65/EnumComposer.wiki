@@ -2,7 +2,7 @@
 
 ## Minimal test program
 
-Here is a simple C# application that can be used to demo EnumComposer. It contains enumeration 'Weekdays' and definition of required attributes. 
+Here is a simple C# application that can be used to experience EnumComposer installed as Visual Studio extension. It contains enumeration 'Weekdays' and definition of required attributes. 
 
 
 ```
@@ -39,7 +39,7 @@ namespace ConsoleApplication1
 }
 ```
 
-After executing EnumComposer, the enumeration should be updated as shown:
+After executing command from Tools\RunEnumComposer menu, the enumeration should be updated with the names of the week days as shown:
 
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
         [EnumSqlSelect("SELECT id, name FROM T_Weekdays")]
@@ -54,4 +54,5 @@ After executing EnumComposer, the enumeration should be updated as shown:
 		//Friday=7,
          }
 
-Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. A fake database, build-in the composer, get called this example. You can change values    to a your SQL server to immediately update data.
+Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. A fake database, build-in the composer, get called this example. 
+You can change values FakeSqlServer and FakeDb to the SQL server of your choice, and immediately update enumeration with your data.
