@@ -8,7 +8,7 @@ Minimal
 
 
 
-{
+class {
 }
 
 
