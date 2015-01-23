@@ -45,6 +45,13 @@ When using EnumComposer as console, the name of the SQL server and the name of t
         }
     }
 
+    [EnumSqlCnn("SqlServer", "SqlDatabase")]
+    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+    public enum AwayTypeEnum
+    {
+  
+    }
+
 
 
 ## Calling EnumComposer as a console application
