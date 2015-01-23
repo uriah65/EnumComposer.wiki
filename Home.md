@@ -1,23 +1,13 @@
 # Welcome to the EnumComposer !
 
-Enumeration Composer allows to update enums definitions in C# code files by query a SQL Server tables. An enumeration can be associated with a SQL SELECT statement which will define it's options.
+Enumeration Composer allows to update enums definitions in C# code files by query a SQL Server tables. An enumeration can be associated with a SQL SELECT statement which will define enumeration options.
 
-To reduce pollution of C# code with unnecessary definitions EnumComposer preserves commented options of the enumeration. Look-up tables could be large, and not all options are used in the code at the moment. Commented options will be honored by EnumComposer.
+To reduce pollution of the C# code with unnecessary definitions EnumComposer preserves commented enumeration options. Look-up tables could be large, and not all options are used in the code at the moment. Commented options will be honored by EnumComposer in consecutive updates.
 
 Composer can be executes as a console application or can be installed as a Visual Studio Extension and run from the Tools menu.
  
 ## Preparing C# code
-With a custom attribute, enums can be marked up with a select statement, that allows fetch enumeration options values and names. SELECT should return two fields, - integer and a string, - that will be used to fill up enumeration body.
-   
-
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
-    public enum AwayTypeEnum
-    {
-  
-    }
-
-Note, that SELECT statement can have WHERE clause that can be used to control scope.
-You should also define simple 'empty' EnumSqlSelect attribute elsewhere in your C# code. 
+You have to define simple 'empty' EnumSqlSelect attribute elsewhere in your C# code. 
  
 
     
@@ -32,6 +22,17 @@ You should also define simple 'empty' EnumSqlSelect attribute elsewhere in your 
 
 
 
+
+With a custom attribute, enums can be marked up with a select statement, that allows fetch enumeration options values and names. SELECT should return two fields, - integer and a string, - that will be used to fill up enumeration body.
+   
+
+    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+    public enum AwayTypeEnum
+    {
+  
+    }
+
+Note, that SELECT statement can have WHERE clause that can be used to control scope.
 ## Calling EnumComposer from command line
 Composer is called as below:
 
