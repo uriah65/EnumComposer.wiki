@@ -57,7 +57,7 @@ After executing EnumComposer, the enumeration should be updated as shown:
 		//Friday=7,
          }
 
-Of course, in the real application attributes definition should be defined in some separate infrastructure classes. A fake database, build in the composer is used in this example. You can change   [EnumSqlCnn("FakeSqlServer", "FakeDb")] to a your SQL server to your own data.
+Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. A fake database, build-in the composer, get called this example. You can change values    to a your SQL server to immediately update data.
 
 
 
