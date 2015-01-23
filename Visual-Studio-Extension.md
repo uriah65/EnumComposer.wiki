@@ -10,6 +10,7 @@ Minimal
 
 
 
+{
 using System;
 namespace ConsoleApplication1
 {
@@ -39,7 +40,7 @@ namespace ConsoleApplication1
 
     }
 }
-
+}
 
 
 
