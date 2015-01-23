@@ -55,7 +55,7 @@ When using EnumComposer as console, the name of the SQL server and the name of t
 
 When EnumComposer is used as Visual Studio Package, EnumSqlCnn attribute must be used on the first enumeration.
 
-## Calling EnumComposer as a console application
+## Running EnumComposer as a console
 Composer is called as below:
 
 
@@ -67,6 +67,9 @@ EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDat
 
 
 Where arguments are input file path (-i Enums.cs), output file path (-o Enums.cs), name of the SQL Server (-s SqlServerName) and name of the SQL Server Database (-d SqlServerDatabase). Composer will connect to sql server using integrated security and will execute queries defined by EnumSqlSelect attributes. (Watch for SQL injection)
+
+## Running EnumComposer from Visual Studio
+After installing EnumComposerVSP.vsix package EnumComposer command will be shown in the Tools menu. When selected, EmunComposer command will scan currently opened C# file and update attributed enumerations. Output debug window will be used to log progress.
 
 ##Modifications to C# file
 As a result of Composer execution enumeration options would be auto filled. After the first run, options would be commented. 
