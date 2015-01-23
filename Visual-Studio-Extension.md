@@ -4,7 +4,7 @@
 
 ## Minimal test program
 
-Minimal
+Here is an example of a minimal C# code that can be used to test EnumComposer
 
 
 ***
