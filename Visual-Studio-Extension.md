@@ -5,9 +5,6 @@
 Here is a simple C# application that can be used to demo EnumComposer. It contains enumeration 'Weekdays' and definition of required attributes. 
 
 
-***
-
-
 ```
 {
 using System;
