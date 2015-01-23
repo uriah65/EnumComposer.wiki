@@ -58,10 +58,3 @@ After executing EnumComposer, the enumeration should be updated as shown:
          }
 
 Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. A fake database, build-in the composer, get called this example. You can change values    to a your SQL server to immediately update data.
-
-
-
-
-....
-
-
