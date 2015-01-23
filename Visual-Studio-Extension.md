@@ -18,7 +18,6 @@ namespace ConsoleApplication1
         public enum Weekdays
         {
         }
-
         static void Main(string[] args)
         {
 
