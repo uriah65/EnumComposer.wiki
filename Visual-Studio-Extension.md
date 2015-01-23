@@ -1,10 +1,8 @@
-# Visual Studio Package
-
-## Installation / Removal
+# Visual Studio Extension 
 
 ## Minimal test program
 
-Here is an example of a minimal C# code that can be used to test EnumComposer
+Here is a simple C# application that can be used to demo EnumComposer. It contains enumeration 'Weekdays' and definition of required attributes. 
 
 
 ***
@@ -43,6 +41,8 @@ namespace ConsoleApplication1
 }
 }
 
+
+After executing 
 
 
 
