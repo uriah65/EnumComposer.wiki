@@ -1,5 +1,3 @@
-# Visual Studio Extension 
-
 ## Minimal test program
 
 Here is a simple C# application that can be used to experience EnumComposer installed as Visual Studio extension. It is a console application that contains enumeration 'Weekdays' and definition of the required attributes. 
