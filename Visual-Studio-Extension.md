@@ -10,8 +10,10 @@ Minimal
 
 
 
-{
 
+
+
+{
 using System;
 namespace ConsoleApplication1
 {
