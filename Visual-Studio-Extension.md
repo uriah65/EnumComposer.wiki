@@ -6,7 +6,6 @@ Here is a simple C# application that can be used to experience EnumComposer inst
 
 
 ```
-{
 using System;
 namespace ConsoleApplication1
 {
@@ -17,6 +16,7 @@ namespace ConsoleApplication1
         public enum Weekdays
         {
         }
+
         static void Main(string[] args)
         {
 
@@ -35,7 +35,6 @@ namespace ConsoleApplication1
         }
 
     }
-}
 }
 ```
 
