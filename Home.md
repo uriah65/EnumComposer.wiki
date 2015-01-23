@@ -23,7 +23,7 @@ You have to define simple 'empty' EnumSqlSelect attribute elsewhere in your C# c
 
 
 
-With a custom attribute, enums can be marked up with a select statement, that allows fetch enumeration options values and names. SELECT should return two fields, - integer and a string, - that will be used to fill up enumeration body.
+Using this attribute, enums can be marked up with a SELECT statement, that will fetch enumeration values and names. SELECT should return two fields, - integer and a string.
    
 
     [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
@@ -32,7 +32,7 @@ With a custom attribute, enums can be marked up with a select statement, that al
   
     }
 
-Note, that SELECT statement can have WHERE clause that can be used to control scope.
+Note, that SELECT statement may have WHERE clause that can be used to control values scope.
 ## Calling EnumComposer from command line
 Composer is called as below:
 
