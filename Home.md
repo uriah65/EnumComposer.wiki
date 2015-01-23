@@ -53,7 +53,7 @@ When using EnumComposer as console, the name of the SQL server and the name of t
     }
 
 
-Only the first enumeration need to have EmunSqlCnn attribute, so the connection information will apply to all following enumerations until that attribute will be redefined. When EnumComposer is used as Visual Studio Package, EnumSqlCnn attribute must be used on the first enumeration.
+Only the first enumeration need to have EmunSqlCnn attribute. Connection information will apply to all following enumerations until attribute will be redefined. When EnumComposer is used as Visual Studio Package, EnumSqlCnn attribute must be used on the first enumeration.
 
 ## Running EnumComposer as a console
 Composer is called as below:
