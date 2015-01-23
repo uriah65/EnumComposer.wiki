@@ -33,7 +33,11 @@ Using this attribute, enums can be marked up with a SELECT statement, that will 
     }
 
 Note, that SELECT statement may have WHERE clause that can be used to control values scope.
-## Calling EnumComposer from command line
+When using EnumComposer as console, the name of the SQL server and the name of the database can be provided in the command line.
+
+
+
+## Calling EnumComposer as a console application
 Composer is called as below:
 
 
