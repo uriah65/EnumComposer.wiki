@@ -1,8 +1,8 @@
-Visual Studio Package
+# Visual Studio Package
 
-Installation / Removal
+## Installation / Removal
 
-Minimal test program
+## Minimal test program
 
 Minimal
 
