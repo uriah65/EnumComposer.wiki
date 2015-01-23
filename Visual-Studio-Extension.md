@@ -8,7 +8,7 @@ Here is a simple C# application that can be used to demo EnumComposer. It contai
 ***
 
 
-
+```
 {
 using System;
 namespace ConsoleApplication1
@@ -40,7 +40,7 @@ namespace ConsoleApplication1
     }
 }
 }
-
+```
 
 After executing EnumComposer, the enumeration should be updated as shown:
 
