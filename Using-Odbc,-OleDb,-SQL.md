@@ -11,7 +11,7 @@ public enum MyTableEnum
 
 And this is an example of **ODBC** connection reading csv text file "C:\Temp\My.txt":
 ```
-[EnumSqlCnn("#ODBC", "Driver={Microsoft Text Driver (*.txt; *.csv)};Dbq=C:\Temp\";Extensions=asc,csv,tab,txt;Persist Security Info=False")]
+[EnumSqlCnn("#ODBC", @"Driver={Microsoft Text Driver (*.txt; *.csv)};Dbq=C:\Temp\";Extensions=asc,csv,tab,txt;Persist Security Info=False")]
 [EnumSqlSelect("SELECT * FROM [MyText.txt]")]
 public enum MyTextEnum
 {
