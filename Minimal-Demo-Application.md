@@ -51,5 +51,16 @@ After executing command from Tools\RunEnumComposer menu, the enumeration should 
 
 In this demo "FakeSqlServer", "FakeDb" are used to invoke build-in demo data source in the composer. You can immediately change values to the SQL Server of your choice, and populate enumeration with your own data.
 
+Remove comments from some options and delete other options completely from the enumeration. Run composer again, as note, that removed options get restored, and you comments stays unchanged.
+
+        [EnumSqlCnn("FakeSqlServer", "FakeDb")]
+        [EnumSqlSelect("SELECT id, name FROM T_Weekdays")]
+        public enum Weekdays
+        {
+		//Sunday=1,
+		//Monday=2,
+		Tuesday=3,
+		Vacation=4,
+         }
 Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. They need to be defined only once.
 
