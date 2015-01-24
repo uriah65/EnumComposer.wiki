@@ -65,4 +65,4 @@ In this demo "FakeSqlServer", "FakeDb" are used to invoke build-in demo data sou
 
 Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. They need to be defined only once.
 
-[EnumSqlSelect()] attribute, should be used for each enumeration you would like to update. However [EnumSqlCnn()] need to be defined only for the first enumeration. 
+[EnumSqlSelect()] attribute, should be used for each enumeration you would like to update. However [EnumSqlCnn()] need to be defined only for the first enumeration.
