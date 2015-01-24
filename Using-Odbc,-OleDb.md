@@ -17,5 +17,13 @@ a
 public enum MyTextEnum
 {
 }
+
+// MyText.txt
+id, name, description
+1, AliceBlue,  	#F0F8FF	 	Shades	Mix
+2, AntiqueWhite,  	#FAEBD7	 	Shades	Mix
+3, Aqua,  	#00FFFF	 	Shades	Mix
+4, Aquamarine,  	#7FFFD4	 	Shades	Mix
+5, Azure,  	#F0FFFF	 	Shades	Mix
 ```
 a
