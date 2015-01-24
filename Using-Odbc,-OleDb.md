@@ -26,8 +26,11 @@ id, name, description
 5, Azure,  	#F0FFFF	 	Shades	Mix
 ```
 
+And this how full connection string can be used to access SQL Server
+```
 [EnumSqlCnn("#SQL", "Server=MySqlServer;Database=MyDatabase;Trusted_Connection=True;")]
 [EnumSqlSelect("SELECT id, name FROM T_MyTable")]
 public enum MyTextEnum
 {
 }
+``
