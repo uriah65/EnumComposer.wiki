@@ -3,7 +3,7 @@ EmunComposer can read data from any data sources that supports **OleDb**, **ODBC
 Here is an example of using **OleDb** to read data from MS Access 2013 database
 ```
 [EnumSqlCnn("#OleDb", @"Provider=Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\Data\AccessTest.accdb;Persist Security Info=False")]
-[EnumSqlSelect("SELECT ProductID, ProductNameFROM products")]
+[EnumSqlSelect("SELECT ProductID, ProductName FROM products")]
 public enum MyTableEnum
 {
 }
