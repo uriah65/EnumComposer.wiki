@@ -9,7 +9,7 @@ public enum MyTableEnum
 }
 ```
 
-Example of **ODBC** connection reading csv text file "C:\Temp\My.txt":
+Example of **ODBC** connection to csv text file "C:\Temp\My.txt":
 ```
 [EnumSqlCnn("#ODBC", @"Driver={Microsoft Text Driver (*.txt; *.csv)};Dbq=C:\Temp\";Extensions=asc,csv,tab,txt;Persist Security Info=False")]
 [EnumSqlSelect("SELECT * FROM [MyText.txt]")]
@@ -33,9 +33,9 @@ Full connection string can be used to access **SQL Server**
 public enum MyTextEnum
 {
 }
-
-or a shorter version
-
+```
+or a shorter version, for integrated security
+```
 [EnumSqlCnn("MySqlServer", "MyDatabase")]
 [EnumSqlSelect("SELECT id, name FROM T_MyTable")]
 public enum MyTextEnum
