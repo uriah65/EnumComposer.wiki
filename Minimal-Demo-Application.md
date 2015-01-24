@@ -51,7 +51,7 @@ After executing command from Tools\RunEnumComposer menu, the enumeration should 
 
 In this demo "FakeSqlServer", "FakeDb" are used to invoke build-in demo data source in the composer. You can immediately change values to the SQL Server of your choice, and populate enumeration with your own data.
 
-Remove comments from some options and delete other options completely from the enumeration. Run composer again, as note, that removed options get restored, and you comments stays unchanged.
+Remove comments from some options and delete other options completely. Run EmunComposer again, - deleted options should be restored, and comments stayed unchanged.
 
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
         [EnumSqlSelect("SELECT id, name FROM T_Weekdays")]
