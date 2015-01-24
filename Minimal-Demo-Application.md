@@ -49,7 +49,7 @@ After executing command from Tools\RunEnumComposer menu, the enumeration should 
 		//Friday=7,
          }
 
-In this demo "FakeSqlServer", "FakeDb" are used to invoke build-in demo data source in the composer. You can immediately change values to the data source of your choice, and populate enumeration with your data.
+In this demo "FakeSqlServer", "FakeDb" are used to invoke build-in demo data source in the composer. You can immediately change values to the SQL Server of your choice, and populate enumeration with your own data.
 
 Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. They need to be defined only once.
 
