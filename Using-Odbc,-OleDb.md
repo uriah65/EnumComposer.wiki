@@ -1,4 +1,4 @@
-EmunComposer can read data from any data sources that supports **OleDb** or **ODBC** connectivity. For example data for enumeration can be read from MS Access, text file, MS Excel Spreadsheet or legacy database. To achieve this a special marker text #OledDb, #ODBC or #SQL is used and the 1st parameter of the EnumSqlCnn attribute, and full connection string is provided in the second parameter.
+EmunComposer can read data from any data sources that supports **OleDb**, **ODBC** or **SQL Server** connectivity. For example data for enumeration can be read from MS Access, text file, MS Excel Spreadsheet or legacy database. To achieve this a special marker text #OledDb, #ODBC or #SQL is used and the 1st parameter of the EnumSqlCnn attribute, and full connection string to the data source is provided as the 2nd parameter.
  
 Here is an example of using **OleDb** to read data from MS Access database
 ```
