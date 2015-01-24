@@ -34,3 +34,9 @@ public enum MyTextEnum
 {
 }
 ``
+
+If EnumComposer is used as console application same parameters can be specified as arguments, if EnumSqlCnn are not used in the code.
+
+```
+EnumComposerConsole.exe  -i code.cs -s ##OleDb -d "Provider=Microsoft.Jet.OLEDB.4.0;Data Source="C:\Data\Northwind.mdb;User Id=admin;Password=;"
+```
