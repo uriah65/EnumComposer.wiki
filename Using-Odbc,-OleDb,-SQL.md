@@ -1,8 +1,8 @@
 EmunComposer can read data from any data sources that supports **OleDb**, **ODBC** or **SQL Server** connectivity. For example data for enumeration can be read from MS Access, text file, MS Excel Spreadsheet or legacy database. To achieve this a special marker text #OledDb, #ODBC or #SQL is used and the 1st parameter of the EnumSqlCnn attribute, and full connection string to the data source is provided as the 2nd parameter.
  
-Here is an example of using **OleDb** to read data from MS Access database
+Here is an example of using **OleDb** to read data from MS Access 2013 database
 ```
-[EnumSqlCnn("#OleDb", "Provider=Microsoft.Jet.OLEDB.4.0;Data Source="C:\Data\Northwind.mdb;User Id=admin;Password=;")]
+[EnumSqlCnn("#OleDb", @"Provider=Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\Data\AccessTest.accdb;Persist Security Info=False")]
 [EnumSqlSelect("SELECT ProductID, ProductNameFROM products")]
 public enum MyTableEnum
 {
