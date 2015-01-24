@@ -1,3 +1,15 @@
-Using full connection string EmunComposer can be connected to other data sources that supports OleDb ot ODBC connectivity. For example data for enumeration can be read from MS Access, text file, MS Excel Spreadsheet or legacy database.
+EmunComposer can read data from any data sources that supports OleDb ot ODBC connectivity. For example data for enumeration can be read from MS Access, text file, MS Excel Spreadsheet or legacy database. To achieve this a special marker text #OledDb, #ODBC or #SQL is used and the 1st parameter of the EnumSqlCnn attribute, and full connection string is provided in the second parameter.
  
-   [EnumSqlCnn("#OleDb", "Provider=sqloledb;Data Source=DELLSTUDIOXPS;Initial Catalog=Arctics;Integrated Security=SSPI;")]
+a
+```
+[EnumSqlCnn("#OleDb", "Provider=sqloledb;Data Source=MySQLServer;Initial Catalog=MyDatabase;Integrated Security=SSPI;")]
+[EnumSqlSelect("SELECT id, name FROM T_MyTable")]
+```
+a
+
+a
+```
+ [EnumSqlCnn("#ODBC", "Driver={Microsoft Text Driver (*.txt; *.csv)};Dbq=C:\Temp\";Extensions=asc,csv,tab,txt;Persist Security Info=False")]
+ [EnumSqlSelect("SELECT * FROM [MyText.txt]")]
+```
+a
