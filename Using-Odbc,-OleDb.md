@@ -1,15 +1,15 @@
 EmunComposer can read data from any data sources that supports OleDb ot ODBC connectivity. For example data for enumeration can be read from MS Access, text file, MS Excel Spreadsheet or legacy database. To achieve this a special marker text #OledDb, #ODBC or #SQL is used and the 1st parameter of the EnumSqlCnn attribute, and full connection string is provided in the second parameter.
  
-Here is an example of using OleDb:
+Here is an example of using OleDb to read data from MS Access database
 ```
-[EnumSqlCnn("#OleDb", "Provider=sqloledb;Data Source=MySQLServer;Initial Catalog=MyDatabase;Integrated Security=SSPI;")]
-[EnumSqlSelect("SELECT id, name FROM T_MyTable")]
+[EnumSqlCnn("#OleDb", "Provider=Microsoft.Jet.OLEDB.4.0;Data Source="C:\Data\Northwind.mdb;User Id=admin;Password=;")]
+[EnumSqlSelect("SELECT ProductID, ProductNameFROM products")]
 public enum MyTableEnum
 {
 }
 ```
 
-This is an example of ODBC connection reading csv text file "C:\Temp\My.txt":
+And this is an example of ODBC connection reading csv text file "C:\Temp\My.txt":
 ```
 [EnumSqlCnn("#ODBC", "Driver={Microsoft Text Driver (*.txt; *.csv)};Dbq=C:\Temp\";Extensions=asc,csv,tab,txt;Persist Security Info=False")]
 [EnumSqlSelect("SELECT * FROM [MyText.txt]")]
@@ -25,4 +25,9 @@ id, name, description
 4, Aquamarine,  	#7FFFD4	 	Shades	Mix
 5, Azure,  	#F0FFFF	 	Shades	Mix
 ```
-a
+
+[EnumSqlCnn("#SQL", "Server=MySqlServer;Database=MyDatabase;Trusted_Connection=True;")]
+[EnumSqlSelect("SELECT id, name FROM T_MyTable")]
+public enum MyTextEnum
+{
+}
