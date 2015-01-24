@@ -4,6 +4,9 @@ a
 ```
 [EnumSqlCnn("#OleDb", "Provider=sqloledb;Data Source=MySQLServer;Initial Catalog=MyDatabase;Integrated Security=SSPI;")]
 [EnumSqlSelect("SELECT id, name FROM T_MyTable")]
+public enum MyTableEnum
+{
+}
 ```
 a
 
@@ -11,5 +14,8 @@ a
 ```
  [EnumSqlCnn("#ODBC", "Driver={Microsoft Text Driver (*.txt; *.csv)};Dbq=C:\Temp\";Extensions=asc,csv,tab,txt;Persist Security Info=False")]
  [EnumSqlSelect("SELECT * FROM [MyText.txt]")]
+public enum MyTextEnum
+{
+}
 ```
 a
