@@ -49,8 +49,6 @@ After executing command from Tools\RunEnumComposer menu, the enumeration should 
 		//Friday=7,
          }
 
-In this demo "FakeSqlServer", "FakeDb" are used to invoke build-in demo data source in the composer. You can immediately change values to the SQL Server of your choice, and populate enumeration with your own data.
-
 Remove comments from some options and delete other options completely. Run EmunComposer again, - deleted options should be restored, and comments remain unchanged.
 
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
@@ -62,5 +60,8 @@ Remove comments from some options and delete other options completely. Run EmunC
 		Tuesday=3,
 		Vacation=4,
          }
+
+In this demo "FakeSqlServer", "FakeDb" are used to invoke build-in demo data source in the composer. You can immediately change values to the SQL Server of your choice, and populate enumeration with your own data.
+
 Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. They need to be defined only once.
 
