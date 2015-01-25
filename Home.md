@@ -1,6 +1,6 @@
 # Welcome to the EnumComposer !
 
-Enumeration Composer allows to update enums definitions in C# code files by query a SQL Server tables. An enumeration can be associated with a SQL SELECT statement which will define enumeration options, and if provided option descriptions.
+Enumeration Composer allows to update enums definitions in C# code files by query a SQL Server tables. An enumeration can be associated with a SQL SELECT statement which will define enumeration options and option descriptions.
 
 To reduce pollution of the C# code with unnecessary definitions EnumComposer preserves commented enumeration options. Look-up tables could be large, and not all options are used in the code at the moment. Commented options will be honored by EnumComposer in consecutive updates.
 
