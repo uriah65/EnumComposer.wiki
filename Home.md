@@ -1,6 +1,6 @@
 # Welcome to the EnumComposer !
 
-Enumeration Composer allows to update enums definitions in C# code files by query a SQL Server tables. An enumeration can be associated with a SQL SELECT statement which will define enumeration options.
+Enumeration Composer allows to update enums definitions in C# code files by query a SQL Server tables. An enumeration can be associated with a SQL SELECT statement which will define enumeration options, and if provided option descriptions.
 
 To reduce pollution of the C# code with unnecessary definitions EnumComposer preserves commented enumeration options. Look-up tables could be large, and not all options are used in the code at the moment. Commented options will be honored by EnumComposer in consecutive updates.
 
@@ -23,10 +23,10 @@ You have to define simple 'empty' EnumSqlSelect attribute elsewhere in your C# c
 
 
 
-Using this attribute, enums can be marked up with a SELECT statement, that will fetch enumeration values and names. SELECT should return two fields, - integer and a string.
+Using this attribute, enums can be marked up with a SELECT statement, that will fetch enumeration values and names. SELECT must return at least two fields, - integer and a string. If the 3rd string field is specified if will be used to populate [Description()] attribute.
    
 
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+    [EnumSqlSelect("SELECT lkc__id, lkc_name, lkc_description FROM T_AwayType")]
     public enum AwayTypeEnum
     {
   
@@ -74,22 +74,18 @@ EnumComposer can be installed as a Visual Studio extension. After installation E
 ##Modifications to C# file
 As a result of Composer execution enumeration options would be auto filled. After the first run, options would be commented. 
 
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
+    [EnumSqlSelect("SELECT lkc__id, lkc_name, lk_description FROM T_AwayType")]
     public enum AwayTypeEnum
     {
         //MediationFaceToFace = 2,
         //MediationPhone = 3,
         //Administrative = 4,
+        //[Description("The best way to be away");
         //Vacation = 5,
         //WritingDay = 6,
         //Training = 22,
         //Seminar = 23,
         //NotAvailable = 24,
-        //SickDays = 39,
-        //Holiday = 42,
-        //ExternalEvent = 43,
-        //OldHoliday = 41,
-        //ReligiousHoliday = 46
     }
 
 Next, required comments can be removed, and subsequent composer executions will preserve that choice.  
@@ -100,15 +96,12 @@ Next, required comments can be removed, and subsequent composer executions will 
         //MediationFaceToFace = 2,
         //MediationPhone = 3,
         //Administrative = 4,
+        [Description("The best way to be away");
         Vacation = 5,
         //WritingDay = 6,
         //Training = 22,
         //Seminar = 23,
         //NotAvailable = 24,
-        //SickDays = 39,
-        Holiday = 42,
-        //ExternalEvent = 43,
-        //OldHoliday = 41,
-        //ReligiousHoliday = 46
+
     }
 
