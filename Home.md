@@ -4,7 +4,7 @@ Enumeration Composer allows to update enums definitions in C# code files by quer
 
 To reduce pollution of the C# code with unnecessary definitions EnumComposer preserves commented enumeration options. Look-up tables could be large, and not all options are used in the code at the moment. Commented options will be honored by EnumComposer in consecutive updates.
 
-Composer can be executes as a [console application](https://github.com/uriah65/EnumComposerConsole) or can be installed as a [Visual Studio 2015 Extension](https://visualstudiogallery.msdn.microsoft.com/f4eb2c38-ca21-4082-9bdf-05f73116de5b?SRC=VSIDE).
+Composer can be executes as a [console application](https://github.com/uriah65/EnumComposerConsole) or can be installed as a [Visual Studio 2015 Extension](https://visualstudiogallery.msdn.microsoft.com/d73f4c8e-d1b6-4c76-a760-253e73315a47).
  
 ## Preparing C# code
 You have to define simple 'empty' EnumSqlSelect attribute elsewhere in your C# code. 
