@@ -40,19 +40,19 @@ After executing command from Tools\RunEnumComposer menu, the enumeration should 
         [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
         public enum Weekdays
         {
-	//[Description("Old English Sunnandæg (pronounced [ˈsunnɑndæj), meaning \"suns day.\"")]
+	//[Description("Old English Sunnandæg ...")]
         //Sunday = 1,
-        //[Description("Old English Mōnandæg (pronounced [ˈmoːnɑndæj]), meaning \"Moons day.\"")]
+        //[Description("Old English Mōnandæg ...")]
         //Monday = 2,
-        //[Description("Old English Tīwesdæg (pronounced [ˈtiːwezdæj], meaning \"Tiws day.\"")]
+        //[Description("Old English Tīwesdæg ..")]
         //Tuesday = 3,
-	//[Description("Old English Wōdnesdæg (pronounced [ˈwoːdnezdæj) meaning the day of the Germanic god Wodan")]
+	//[Description("Old English Wōdnesdæg ...")]
         //Wednesday = 4,
-	//[Description("Old English Þūnresdæg (pronounced [ˈθuːnrezdæj]), meaning Þunors day.")]
+	//[Description("Old English Þūnresdæg ...")]
         //Thursday = 5,
-	//[Description("Old English Frīgedæg (pronounced [ˈfriːjedæj]), meaning the day of the Anglo-Saxon goddess Fríge")]
+	//[Description("Old English Frīgedæg ..")]
         //Friday = 6,
-	//[Description("The only day of the week to retain its Roman origin in English, named after the Roman god Saturn")]
+	//[Description("The only day of the week ..")]
         //Saturday = 7,
          }
 
