@@ -40,20 +40,20 @@ After executing command from Tools\RunEnumComposer menu, the enumeration should 
         [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
         public enum Weekdays
         {
-	//[Description("Old English Sunnandæg ...")]
-        //Sunday = 1,
-        //[Description("Old English Mōnandæg ...")]
-        //Monday = 2,
-        //[Description("Old English Tīwesdæg ..")]
-        //Tuesday = 3,
-	//[Description("Old English Wōdnesdæg ...")]
-        //Wednesday = 4,
-	//[Description("Old English Þūnresdæg ...")]
-        //Thursday = 5,
-	//[Description("Old English Frīgedæg ..")]
-        //Friday = 6,
-	//[Description("The only day of the week ..")]
-        //Saturday = 7,
+//[Description("Old English Sunnandæg ...")]
+//Sunday = 1,
+//[Description("Old English Mōnandæg ...")]
+//Monday = 2,
+//[Description("Old English Tīwesdæg ..")]
+//Tuesday = 3,
+//[Description("Old English Wōdnesdæg ...")]
+//Wednesday = 4,
+//[Description("Old English Þūnresdæg ...")]
+//Thursday = 5,
+//[Description("Old English Frīgedæg ..")]
+//Friday = 6,
+//[Description("The only day of the week ..")]
+//Saturday = 7,
          }
 
 Remove comments from some options and delete other options completely. Run EmunComposer again, - deleted options should be restored, and comments remain unchanged.
