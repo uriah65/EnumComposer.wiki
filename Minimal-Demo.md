@@ -36,6 +36,7 @@ namespace ConsoleApplication1
 
 After executing command from Tools\RunEnumComposer menu, the enumeration should be updated with the names of the week days as shown:
 
+```
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
         [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
         public enum Weekdays
@@ -55,7 +56,7 @@ After executing command from Tools\RunEnumComposer menu, the enumeration should 
 //[Description("The only day of the week ..")]
 //Saturday = 7,
          }
-
+```
 Remove comments from some options and delete other options completely. Run EmunComposer again, - deleted options should be restored, and comments remain unchanged.
 
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
