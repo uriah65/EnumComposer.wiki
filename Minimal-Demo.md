@@ -8,7 +8,7 @@ namespace ConsoleApplication1
     class Program
     {
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
-        [EnumSqlSelect("SELECT id, name FROM T_Weekdays")]
+        [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
         public enum Weekdays
         {
         }
@@ -37,23 +37,23 @@ namespace ConsoleApplication1
 After executing command from Tools\RunEnumComposer menu, the enumeration should be updated with the names of the week days as shown:
 
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
-        [EnumSqlSelect("SELECT id, name FROM T_Weekdays")]
+        [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
         public enum Weekdays
         {
-	//[Description("Old English Sunnandæg (pronounced [ˈsunnɑndæj), meaning \"sun's day.\"")]
+	//[Description("Old English Sunnandæg (pronounced [ˈsunnɑndæj), meaning \"suns day.\"")]
         //Sunday = 1,
-		//[Description("Old English Mōnandæg (pronounced [ˈmoːnɑndæj]), meaning \"Moon's day.\"")]
-//Monday = 2,
-		//[Description("Old English Tīwesdæg (pronounced [ˈtiːwezdæj], meaning \"Tiw's day.\"")]
-//Tuesday = 3,
-		//[Description("Old English Wōdnesdæg (pronounced [ˈwoːdnezdæj) meaning the day of the Germanic god Wodan")]
-//Wednesday = 4,
-		//[Description("Old English Þūnresdæg (pronounced [ˈθuːnrezdæj]), meaning 'Þunor's day'.")]
-//Thursday = 5,
-		//[Description("Old English Frīgedæg (pronounced [ˈfriːjedæj]), meaning the day of the Anglo-Saxon goddess Fríge")]
-//Friday = 6,
-		//[Description("The only day of the week to retain its Roman origin in English, named after the Roman god Saturn")]
-//Saturday = 7,
+        //[Description("Old English Mōnandæg (pronounced [ˈmoːnɑndæj]), meaning \"Moons day.\"")]
+        //Monday = 2,
+        //[Description("Old English Tīwesdæg (pronounced [ˈtiːwezdæj], meaning \"Tiws day.\"")]
+        //Tuesday = 3,
+	//[Description("Old English Wōdnesdæg (pronounced [ˈwoːdnezdæj) meaning the day of the Germanic god Wodan")]
+        //Wednesday = 4,
+	//[Description("Old English Þūnresdæg (pronounced [ˈθuːnrezdæj]), meaning Þunors day.")]
+        //Thursday = 5,
+	//[Description("Old English Frīgedæg (pronounced [ˈfriːjedæj]), meaning the day of the Anglo-Saxon goddess Fríge")]
+        //Friday = 6,
+	//[Description("The only day of the week to retain its Roman origin in English, named after the Roman god Saturn")]
+        //Saturday = 7,
          }
 
 Remove comments from some options and delete other options completely. Run EmunComposer again, - deleted options should be restored, and comments remain unchanged.
