@@ -7,7 +7,7 @@ To reduce pollution of the C# code with unnecessary definitions EnumComposer pre
 Composer can be executes as a [console application](https://github.com/uriah65/EnumComposerConsole) or can be installed as a [Visual Studio 2015 Extension](https://visualstudiogallery.msdn.microsoft.com/d73f4c8e-d1b6-4c76-a760-253e73315a47).
  
 ## Preparing C# code
-Two 'empty' attributes has to be defined elsewhere in your C# code.  
+Two 'empty' attributes has to be defined elsewhere in your C# code as follows:  
 ```    
     [AttributeUsage(AttributeTargets.Enum)]
     public class EnumSqlCnnAttribute : Attribute
@@ -21,7 +21,7 @@ Two 'empty' attributes has to be defined elsewhere in your C# code.
         public EnumSqlSelectAttribute(string selectSQL) {}
     }
 ```
-Then, enumerations in any other code files can be decorated to specify the data source and source of the constants in the enumeration list. EnumSqlCnn attribute can be defined only for the first enumeration in the file, and not need to be repeated for the following enumerations.
+Then, enumerations in any other source file can be decorated to define data source and source of the values in the enumeration list. 
 ```
      [EnumSqlCnn("(local)", "AdventureWorks2014")]
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
@@ -39,8 +39,8 @@ Then, enumerations in any other code files can be decorated to specify the data 
      {      
      }
 ```
-
-SELECT statement is used to fetch enumeration values and names. It should return an integer and a string or an integer and two strings. The 2nd string will be used to populate [Description()] for the enumeration value.
+Note, that the EnumSqlCnn attribute need to be defined only for the first enumeration and implicitly apply for the consecutive enumerations.
+SELECT statement should return an integer and a string and is used to fetch enumeration values and names. It SELECT statement has two strings, - the last one will be used to populate [Description()] attributes.
    
 
     [EnumSqlSelect("SELECT lkc__id, lkc_name, lkc_description FROM T_AwayType")]
