@@ -39,9 +39,11 @@ Then, enumerations in any other source file can be decorated to define data sour
      {      
      }
 ```
-Note, that the EnumSqlCnn attribute need to be defined only for the first enumeration and implicitly apply for the consecutive enumerations.
-SELECT statement should return an integer and a string and is used to fetch enumeration values and names. It SELECT statement returns additional 2nd string, it will be used to populate [Description()] attributes for enumeration values.
-After execution of the EnumComposer the code above will be updated:
+Note, that the EnumSqlCnn attribute need to be defined only for the first enumeration and implicitly apply for the consecutive ones.
+SELECT statement returns an integer and a string used to build enumeration values and names. If additional string is returned, it will define  [Description()] attributes for enumeration values.
+
+
+After execution of the EnumComposer the code above will look like this:
 ```
      [EnumSqlCnn("(local)", "AdventureWorks2014")]
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
