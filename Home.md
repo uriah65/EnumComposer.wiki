@@ -62,14 +62,21 @@ After execution of the EnumComposer the code above will be updated:
         AssistantSalesAgent = 2,
         AssistantSalesRepresentative = 3,
         CoordinatorForeignMarkets = 4,
-        ExportAdministrator = 5,
-        InternationalMarketingManager = 6,
         ....
      }
 
      [EnumSqlSelect("SELECT ContactTypeID, Name, Name FROM Person.ContactType")]
      public enum ContactType2Enum
-     {      
+     {   
+        [Description("Accounting Manager")]
+        AccountingManager = 1,
+        [Description("Assistant Sales Agent")]
+        AssistantSalesAgent = 2,
+        [Description("Assistant Sales Representative")]
+        AssistantSalesRepresentative = 3,
+        [Description("Coordinator Foreign Markets")]
+        CoordinatorForeignMarkets = 4,   
+        ...
      }
 ``` 
 
