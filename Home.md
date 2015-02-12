@@ -106,36 +106,32 @@ EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDat
 
 Where arguments are input file path (-i Enums.cs), output file path (-o Enums.cs), name of the SQL Server (-s SqlServerName) and name of the SQL Server Database (-d SqlServerDatabase). Composer will connect to sql server using integrated security and will execute queries defined by EnumSqlSelect attributes. (Watch for SQL injection)
 
-##Modifications to C# file
-As a result of Composer execution enumeration options would be auto filled. After the first run, options would be commented. 
-
-    [EnumSqlSelect("SELECT lkc__id, lkc_name, lk_description FROM T_AwayType")]
-    public enum AwayTypeEnum
-    {
-        //MediationFaceToFace = 2,
-        //MediationPhone = 3,
-        //Administrative = 4,
-        //[Description("The best way to be away");
-        //Vacation = 5,
-        //WritingDay = 6,
-        //Training = 22,
-        //Seminar = 23,
-        //NotAvailable = 24,
-    }
-
-Next, required comments can be removed, and subsequent composer executions will preserve that choice.  
-
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
-    public enum AwayTypeEnum
-    {
-        //MediationFaceToFace = 2,
-        //MediationPhone = 3,
-        //Administrative = 4,
-        [Description("The best way to be away");
-        Vacation = 5,
-        //WritingDay = 6,
-        //Training = 22,
-        //Seminar = 23,
-        //NotAvailable = 24,
-
-    }
+##Commented Options
+After the first time of EnumComposer execution generated values will be commented. 
+```
+     [EnumSqlCnn("(local)", "AdventureWorks2014")]
+     [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
+     public enum AddressTypeEnum
+     {
+        //Billing = 1,
+        //Home = 2,
+        //MainOffice = 3,
+        //Primary = 4,
+        //Shipping = 5,
+        //Archive = 6,
+     }
+```
+You can remove comments from all or part of values, and subsequent composer executions will preserve your choice.  
+```
+     [EnumSqlCnn("(local)", "AdventureWorks2014")]
+     [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
+     public enum AddressTypeEnum
+     {
+        Billing = 1,
+        //Home = 2,
+        MainOffice = 3,
+        //Primary = 4,
+        //Shipping = 5,
+        Archive = 6,
+     }
+```
