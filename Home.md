@@ -7,7 +7,7 @@ To reduce pollution of the C# code with unnecessary definitions EnumComposer pre
 Composer can be executes as a [console application](https://github.com/uriah65/EnumComposerConsole) or can be installed as a [Visual Studio 2015 Extension](https://visualstudiogallery.msdn.microsoft.com/d73f4c8e-d1b6-4c76-a760-253e73315a47).
  
 ## Preparing C# code
-You have to define two 'empty' attribute elsewhere in your C# code. EnumSqlCnn attribute allow to specify data source, and EnumSqlSelect attribute enumeration list. 
+Two 'empty' attributes has to be defined elsewhere in your C# code. The first EnumSqlCnn attribute is used to specify data source, and the second - EnumSqlSelect defines named constants in the enumeration list. 
  
 ```    
     [AttributeUsage(AttributeTargets.Enum)]
@@ -24,8 +24,6 @@ You have to define two 'empty' attribute elsewhere in your C# code. EnumSqlCnn a
 
 
 ```
-
-
 
 
 Using this attribute, enums can be marked up with a SELECT statement, that will fetch enumeration values and names. SELECT must return at least two fields, - integer and a string. If the 3rd string field is specified if will be used to populate [Description()] attribute.
