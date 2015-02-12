@@ -90,21 +90,19 @@ When using EnumComposer as console, the EnumSqlCnn is not required, and the data
 ## Running EnumComposer from Visual Studio
 EnumComposer can be installed as a Visual Studio 2015 extension. After installation EnumComposer command will be shown in the Tools menu. Running this command will scan currently opened C# file and update enumerations according the the attributes.Visual Studio Output Window is used to log the progress and possible errors. 
 
-Single file C# [demo application](https://github.com/uriah65/EnumComposer/wiki/Minimal-Demo) can be used as an immediate test and the demo of the EnumComposer.
+Single file C# [demo application](https://github.com/uriah65/EnumComposer/wiki/Minimal-Demo) can be used as an immediate test and a demo of the EnumComposer.
 
 
 ## Running EnumComposer as a console
-Composer is called as below:
+EnumComposer can be executed outside Visual Studio as a Windows console application. Composer is called as below:
 
-
-
-
+```
 EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDatabase
 
-
-
+```
 
 Where arguments are input file path (-i Enums.cs), output file path (-o Enums.cs), name of the SQL Server (-s SqlServerName) and name of the SQL Server Database (-d SqlServerDatabase). Composer will connect to sql server using integrated security and will execute queries defined by EnumSqlSelect attributes. (Watch for SQL injection)
+ [console application](https://github.com/uriah65/EnumComposerConsole).
 
 ##Commented Options
 After the first EnumComposer execution generated values will be commented. 
