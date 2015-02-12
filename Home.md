@@ -88,8 +88,8 @@ When using EnumComposer as console, the EnumSqlCnn is not required, and the data
 
 
 ## Running EnumComposer from Visual Studio
-EnumComposer can be installed as a Visual Studio 2015 extension. After installation EnumComposer command is shown in the Tools menu. Running command will scan currently opened C# file and update enumerations according the the attributes.
-Visual Studio Output Window is used to log the progress and possible errors. 
+EnumComposer can be installed as a Visual Studio 2015 extension. After installation EnumComposer command is shown in the Tools menu. Running this command will scan currently opened C# file and update enumerations according the the attributes.Visual Studio Output Window is used to log the progress and possible errors. 
+
 Single file C# [demo application](https://github.com/uriah65/EnumComposer/wiki/Minimal-Demo) can be used as an immediate test and demo of the EnumComposer extension.
 
 
