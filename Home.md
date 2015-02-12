@@ -21,7 +21,7 @@ Two 'empty' attributes has to be defined elsewhere in your C# code.
         public EnumSqlSelectAttribute(string selectSQL) {}
     }
 ```
-The first EnumSqlCnn attribute is used to specify data source, and the second - EnumSqlSelect defines named constants in the enumeration list. 
+Then, enumerations in any other code files can be decorated to specify the data source and source of the constants in the enumeration list. EnumSqlCnn attribute can be defined only for the first enumeration in the file, and not need to be repeated for the following enumerations.
 ```
      [EnumSqlCnn("(local)", "AdventureWorks2014")]
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
@@ -34,9 +34,13 @@ The first EnumSqlCnn attribute is used to specify data source, and the second - 
      {      
      }
 
+     [EnumSqlSelect("SELECT ContactTypeID, Name, Name FROM Person.ContactType")]
+     public enum ContactType2Enum
+     {      
+     }
 ```
 
-Using this attribute, enums can be marked up with a SELECT statement, that will fetch enumeration values and names. SELECT must return at least two fields, - integer and a string. If the 3rd string field is specified if will be used to populate [Description()] attribute.
+SELECT statement is used to fetch enumeration values and names. It should return an integer and a string or an integer and two strings. The 2nd string will be used to populate [Description()] for the enumeration value.
    
 
     [EnumSqlSelect("SELECT lkc__id, lkc_name, lkc_description FROM T_AwayType")]
