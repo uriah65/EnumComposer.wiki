@@ -1,5 +1,4 @@
-Here is a C# console application that can be used to experience EnumComposer installed as Visual Studio extension. It is a console application that contains enumeration 'Weekdays' and well as definition of the required attributes. 
-
+Here is a single file C# console application that can be used to demo EnumComposer. Using Visual Studio 2015, create a new Windows Console Application and replace all content of the Program.cs with the following: 
 
 ```
 using System;
@@ -33,9 +32,7 @@ namespace ConsoleApplication1
     }
 }
 ```
-
-After executing command from Tools\RunEnumComposer menu, the enumeration should be updated with the names of the week days as shown:
-
+Then, from the Visual Studio Tools menu, execute RunEnumComposer command. Weekdays enumeration in your file should be updated as shown:
 ```
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
         [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
@@ -57,7 +54,9 @@ After executing command from Tools\RunEnumComposer menu, the enumeration should 
          //Saturday = 7,
          }
 ```
-Remove comments from some options and delete other options completely. Run EmunComposer again, - deleted options should be restored, and comments remain unchanged.
+Values are populated from the database "FakeSqlServer"/"FakeDb" build in the EnumComposer for demo purposes.  
+
+Now, remove comments from some values and delete other values completely. Re-run RunEnumComposer command and observe that deleted values has been restored but commented values remain unchanged.
 
 ```
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
@@ -80,8 +79,9 @@ Remove comments from some options and delete other options completely. Run EmunC
          Saturday = 7,
          }
 ```
-In this demo "FakeSqlServer", "FakeDb" are used to invoke build-in demo data source in the composer. You can immediately change values to the SQL Server of your choice, and populate enumeration with your own data.
+Next, change demo values "FakeSqlServer", "FakeDb" to you local data source and populate enumeration with your own data.
 
-Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes should be defined in a separate infrastructure classes. They need to be defined only once.
+[EnumSqlSelect()] attribute, should be used for each enumeration you would like to update. However [EnumSqlCnn()] need to be defined only for the first enumeration in a file.
 
-[EnumSqlSelect()] attribute, should be used for each enumeration you would like to update. However [EnumSqlCnn()] need to be defined only for the first enumeration.
+Of course, in the real application EnumSqlCnn and EnumSqlSelect attributes can be defined in a separate infrastructure class. They need to be defined only once per solution.
+
