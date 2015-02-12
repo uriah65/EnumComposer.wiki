@@ -98,11 +98,16 @@ EnumComposer can be executed outside Visual Studio as a Windows console applicat
 
 ```
 EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDatabase
-
+where
+-i source C# file
+-o output C# file
+-s, -d location of the data source
 ```
-
-Where arguments are input file path (-i Enums.cs), output file path (-o Enums.cs), name of the SQL Server (-s SqlServerName) and name of the SQL Server Database (-d SqlServerDatabase). Composer will connect to sql server using integrated security and will execute queries defined by EnumSqlSelect attributes. (Watch for SQL injection)
- [console application](https://github.com/uriah65/EnumComposerConsole).
+To get detailed description of all arguments call
+```
+EnumComposerConsole.exe --help
+```
+You can download EnumComposerConsole.exe, as well as some immediately ready to use samples from [console application](https://github.com/uriah65/EnumComposerConsole).
 
 ##Commented Options
 After the first EnumComposer execution generated values will be commented. 
