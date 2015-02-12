@@ -40,37 +40,46 @@ Then, enumerations in any other source file can be decorated to define data sour
      }
 ```
 Note, that the EnumSqlCnn attribute need to be defined only for the first enumeration and implicitly apply for the consecutive enumerations.
-SELECT statement should return an integer and a string and is used to fetch enumeration values and names. It SELECT statement has two strings, - the last one will be used to populate [Description()] attributes.
-   
+SELECT statement should return an integer and a string and is used to fetch enumeration values and names. It SELECT statement returns additional 2nd string, it will be used to populate [Description()] attributes for enumeration values.
+After execution of the EnumComposer the code above will be updated:
+```
+     [EnumSqlCnn("(local)", "AdventureWorks2014")]
+     [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
+     public enum AddressTypeEnum
+     {
+        Billing = 1,
+        Home = 2,
+        MainOffice = 3,
+        Primary = 4,
+        Shipping = 5,
+        Archive = 6,
+     }
 
-    [EnumSqlSelect("SELECT lkc__id, lkc_name, lkc_description FROM T_AwayType")]
-    public enum AwayTypeEnum
-    {
-  
-    }
+     [EnumSqlSelect("SELECT ContactTypeID, Name FROM Person.ContactType")]
+     public enum ContactTypeEnum
+     {      
+        AccountingManager = 1,
+        AssistantSalesAgent = 2,
+        AssistantSalesRepresentative = 3,
+        CoordinatorForeignMarkets = 4,
+        ExportAdministrator = 5,
+        InternationalMarketingManager = 6,
+        ....
+     }
+
+     [EnumSqlSelect("SELECT ContactTypeID, Name, Name FROM Person.ContactType")]
+     public enum ContactType2Enum
+     {      
+     }
+``` 
 
 Note, that SELECT statement may have WHERE clause that can be used to control values scope.
 
 When using EnumComposer as console, the name of the SQL server and the name of the database can be provided in the command line. Alternately, another simple attribute can be used to provide this information. 
 
 
-    [AttributeUsage(AttributeTargets.Enum)]
-    public class EnumSqlCnnAttribute : Attribute
-    {
-        public EnumSqlCnnAttribute(string sqlServer, string sqlDatabase)
-        {
-        }
-    }
-
-    [EnumSqlCnn("SqlServer", "SqlDatabase")]
-    [EnumSqlSelect("SELECT lkc__id, lkc_name FROM T_AwayType")]
-    public enum AwayTypeEnum
-    {
-  
-    }
 
 
-Only the first enumeration need to have EmunSqlCnn attribute. Connection information will apply to all following enumerations until attribute will be redefined. When EnumComposer is used as Visual Studio Package, EnumSqlCnn attribute must be used on the first enumeration.
 
 ## Running EnumComposer as a console
 Composer is called as below:
