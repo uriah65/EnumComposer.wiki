@@ -1,6 +1,6 @@
 # Welcome to the EnumComposer !
 
-Enumeration Composer allows to generate and update enumeration definitions in C# source files by query external data, from MS SQL Server, OLEDB or ODBC data sources. Enumerations are associated with SELECT statements which define enumeration values, names and value descriptions.
+Enumeration Composer allows to generate and update enumeration definitions in C# files by query an external data, such as MS SQL Server, OleDb or ODBC sources. Enumerations are associated with SELECT statements to define enumeration values, names and descriptions.
 
 To reduce pollution of the C# code with unnecessary definitions EnumComposer preserves commented enumeration values. Look-up tables could be large, and not all values can be used in the code at a moment. Commented options will be honored by EnumComposer in consecutive updates.
 
@@ -21,7 +21,7 @@ Two 'empty' attributes has to be defined elsewhere in your C# code as follows:
         public EnumSqlSelectAttribute(string selectSQL) {}
     }
 ```
-Then, enumerations in any other source file can be decorated to define data source and source of the values in the enumeration list. 
+Using attributes, enumerations in other source files can be decorated to define data source and source of the values in the enumeration lists. 
 ```
      [EnumSqlCnn("(local)", "AdventureWorks2014")]
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
@@ -39,8 +39,8 @@ Then, enumerations in any other source file can be decorated to define data sour
      {      
      }
 ```
-Note, that the EnumSqlCnn attribute need to be defined only for the first enumeration and implicitly apply for the consecutive ones.
-SELECT statement returns an integer and a string used to build enumeration values and names. If additional string is returned, it will define  [Description()] attributes for enumeration values.
+EnumSqlCnn attribute need to be defined only once a file, for the first enumeration and implicitly apply for the consecutive ones.
+SELECT statement has to return an integer and a string used to build enumeration values and names. If additional string is returned, it will define [Description()] attributes for enumeration values.
 
 
 After execution of the EnumComposer the code above will look like this:
@@ -84,8 +84,7 @@ After execution of the EnumComposer the code above will look like this:
 
 Note, that SELECT statement may have WHERE clause that can be used to control values scope.
 
-When using EnumComposer as console, the name of the SQL server and the name of the database can be provided in the command line. Alternately, another simple attribute can be used to provide this information. 
-
+When using EnumComposer as console, the EnumSqlCnn is not required, and the data source can be provided in the command line. 
 
 
 
