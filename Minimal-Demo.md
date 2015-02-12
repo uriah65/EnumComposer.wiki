@@ -33,6 +33,7 @@ namespace ConsoleApplication1
 }
 ```
 1). Using Visual Studio 2015, create a new Windows Console Application and replace all content of the Program.cs with the code above. 
+
 2). From the Visual Studio Tools menu, execute RunEnumComposer command. Weekdays enumeration in your file should be updated as shown:
 ```
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
