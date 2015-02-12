@@ -32,7 +32,7 @@ namespace ConsoleApplication1
     }
 }
 ```
-1). Using Visual Studio 2015, create a new Windows Console Application and replace all content of the Program.cs with the code above. 
+1). Using Visual Studio 2015, create a new Windows Console Application and replace all content of the Program.cs file with the code above. 
 
 2). From the Visual Studio Tools menu, execute RunEnumComposer command. Weekdays enumeration in your file should be updated as shown:
 ```
@@ -56,9 +56,9 @@ namespace ConsoleApplication1
          //Saturday = 7,
          }
 ```
-Values are populated from the database "FakeSqlServer"/"FakeDb" build in the EnumComposer for demo purposes.  
+Values are populated from the database build in the EnumComposer for demo purposes ("FakeSqlServer"/"FakeDb" ).  
 
-3). Remove comments from some values and delete other values completely. Re-run RunEnumComposer command and observe that deleted values has been restored but commented values remain unchanged.
+3). Remove comments from some values and delete other values completely. Re-run RunEnumComposer command and observe that deleted values has been restored and commented values remain unchanged.
 
 ```
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
@@ -81,7 +81,9 @@ Values are populated from the database "FakeSqlServer"/"FakeDb" build in the Enu
          Saturday = 7,
          }
 ```
-4). Change demo values "FakeSqlServer", "FakeDb" to you local data source, modify SELECT statement and populate enumeration with your own data.
+4). Replace demo values "FakeSqlServer"/"FakeDb" to you local data source and modify SELECT statement accordingly. Execute RunEnumComposer and populate enumeration with your own data.
 
-Note, that [EnumSqlCnn()] need to be defined only for the first enumeration in a file. And of course, in the real application EnumSqlCnn and EnumSqlSelect attributes can be defined in a separate infrastructure classes. They need to be defined only once per solution.
+Note, that [EnumSqlCnn()] need to be defined only for the first enumeration in a file. 
+
+In the real application EnumSqlCnn and EnumSqlSelect attributes can be defined in a separate infrastructure classes. They need to be defined only once per solution.
 
