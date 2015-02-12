@@ -98,16 +98,17 @@ EnumComposer can be executed outside Visual Studio as a Windows console applicat
 
 ```
 EnumComposerConsole.exe -i Enums.cs -o Enums.cs -s SqlServerName -d SqlServerDatabase
+
 where
 -i source C# file
 -o output C# file
--s, -d location of the data source
+-s, -d arguments as in EnumSqlCnn attribute
 ```
 To get detailed description of all arguments call
 ```
 EnumComposerConsole.exe --help
 ```
-You can download EnumComposerConsole.exe, as well as some immediately ready to use samples from [console application](https://github.com/uriah65/EnumComposerConsole).
+You can download EnumComposerConsole.exe, as well as some immediately ready to run examples from [console application](https://github.com/uriah65/EnumComposerConsole).
 
 ##Commented Options
 After the first EnumComposer execution generated values will be commented. 
