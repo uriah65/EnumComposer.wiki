@@ -1,4 +1,4 @@
-Connection string to the data source can also be defined in the App.config or Web.config files located at the project or solution folders.
+Connection string to the data source can also be defined in the App.config or Web.config files located at the project or solution folders. Here is an example of configuration file with 3 connection strings.
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
@@ -11,7 +11,6 @@ Connection string to the data source can also be defined in the App.config or We
 ...
 ```  
 In this scenario C# code could look like
-
 ```
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
      public enum AddressTypeEnum
