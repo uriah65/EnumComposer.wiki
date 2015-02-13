@@ -8,6 +8,5 @@ Connection string to the data source can also be defined in the App.config or We
     <add name="Access" providerName="System.Data.OleDb" connectionString="Provider=Microsoft.ACE.OLEDB.12.0;Data Source=c:\temp\database.accdb;Persist Security Info=False" />
     <add name="Text" providerName="System.Data.Odbc" connectionString="Driver={Microsoft Text Driver (*.txt; *.csv)};Dbq=c:\temp\;Extensions=asc,csv,tab,txt;Persist Security Info=False" />
   </connectionStrings>
-    <startup> 
-
+...
 ```  
