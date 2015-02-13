@@ -30,9 +30,4 @@ In this scenario C# code could look like
      {
      }
 ```
-
-
-
-```
-
- 
+Where AddressTypeEnum is using connection string with a default name=EnumComposer, and next enumerations are using connection strings with the names "Access" and "Text".
