@@ -10,3 +10,29 @@ Connection string to the data source can also be defined in the App.config or We
   </connectionStrings>
 ...
 ```  
+In this scenario C# code could look like
+
+```
+     [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
+     public enum AddressTypeEnum
+     {
+     }
+     
+     [EnumSqlCnn("#CONFIG", @"Access")]
+     [EnumSqlSelect("SELECT id, name, notes FROM T_Colors")]
+     public enum AccessEnum
+     {
+     }
+
+     [EnumSqlCnn("#CONFIG", @"Text")]
+     [EnumSqlSelect(@"SELECT * FROM [data.csv]")]
+     public enum OdbcEnum
+     {
+     }
+```
+
+
+
+```
+
+ 
