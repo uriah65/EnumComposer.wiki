@@ -34,7 +34,7 @@ namespace ConsoleApplication1
 ```
 1). Using Visual Studio 2015, create a new Windows Console Application and replace Program.cs file with the code above. 
 
-2). From the Visual Studio Tools menu, execute RunEnumComposer command. Weekdays enumeration will be populated:
+2). From the Visual Studio Tools menu, execute RunEnumComposer command. Weekdays enumeration will be updated:
 ```
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
         [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
@@ -56,7 +56,7 @@ namespace ConsoleApplication1
          //Saturday = 7,
          }
 ```
-Values are populated from the database which build in the EnumComposer for demo purposes ("FakeSqlServer"/"FakeDb" ).  
+Values are populated from a small demo 'database' build in the EnumComposer ("FakeSqlServer"/"FakeDb" ).  
 
 3). Remove comments from some values and delete other values completely. Re-run RunEnumComposer command and observe that deleted values has been restored and commented values remain unchanged.
 
