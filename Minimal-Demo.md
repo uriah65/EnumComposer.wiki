@@ -1,4 +1,4 @@
-Here is a single file console application that can be used to demo EnumComposer.
+Here is a one-file console application that can be used to demo EnumComposer.
 
 ```
 using System;
