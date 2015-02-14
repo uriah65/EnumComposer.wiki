@@ -1,6 +1,6 @@
 # Welcome to the EnumComposer !
 
-Enumeration Composer allows to generate and update enumeration definitions in C# files by query an external data, such as MS SQL Server, OleDb or ODBC sources. Enumerations are associated with SELECT statements to define enumeration values, names and descriptions.
+Enumeration Composer allows to generate and update enumeration definitions in C# files by query an external data, such as MS SQL Server, OleDb or ODBC sources. Enumerations are associated with SELECT statements to define enumeration values, names and descriptions. Connections to the data source can be defined in [*.config files](https://github.com/uriah65/EnumComposer/wiki/Using-App.config-or-Web.config) or directly in C# code.
 
 To reduce pollution of the C# code with unnecessary definitions EnumComposer preserves commented enumeration values. Look-up tables could be large, and not all values can be used in the code at a moment. Commented options will be honored by EnumComposer in consecutive updates.
 
