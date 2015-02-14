@@ -56,7 +56,7 @@ namespace ConsoleApplication1
          //Saturday = 7,
          }
 ```
-Values are populated from a small demo 'database' build in the EnumComposer ("FakeSqlServer"/"FakeDb" ).  
+Values are populated from a small 'database' build in the EnumComposer ("FakeSqlServer"/"FakeDb") for the demo purposes.  
 
 3). Remove comments from some values and delete other values completely. Re-run RunEnumComposer command and observe that deleted values has been restored and commented values remain unchanged.
 
@@ -83,7 +83,8 @@ Values are populated from a small demo 'database' build in the EnumComposer ("Fa
 ```
 4). Replace demo values "FakeSqlServer"/"FakeDb" to you local data source and modify SELECT statement accordingly. Execute RunEnumComposer and populate enumeration with your own data.
 
-Note, that [EnumSqlCnn()] need to be defined only for the first enumeration in a file. 
+5). Create connection string to your local data source in the App.config (Web.config) file with the name 'EnumComposer'. Delete [EnumSqlCnn()] attribute, and run EnumComposer.
 
+P.S.
 In the real application EnumSqlCnn and EnumSqlSelect attributes can be defined in a separate infrastructure classes. They need to be defined only once per solution.
 
