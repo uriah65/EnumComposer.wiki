@@ -2,7 +2,7 @@ Connection string to the data source can also be defined in the App.config or We
 
 Default name of the connection string is the 'EnumComposer', however other names can be used too. Here is an example of configuration file with 3 connection strings.
 
-```C#
+```XML
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
   <connectionStrings>
