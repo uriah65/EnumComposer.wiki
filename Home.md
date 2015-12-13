@@ -22,7 +22,7 @@ Two 'empty' attributes has to be defined elsewhere in your C# code as follows:
     }
 ```
 Using attributes, enumerations in other source files can be decorated to define data source and source of the values in the enumeration lists. 
-```
+```C#
      [EnumSqlCnn("(local)", "AdventureWorks2014")]
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
      public enum AddressTypeEnum
@@ -44,7 +44,7 @@ SELECT statement has to return an integer and a string used to build enumeration
 
 
 After execution of the EnumComposer the code above will look like this:
-```
+```C#
      [EnumSqlCnn("(local)", "AdventureWorks2014")]
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
      public enum AddressTypeEnum
@@ -112,7 +112,7 @@ You can download EnumComposerConsole.exe, as well as some immediately ready to r
 
 ##Commented Options
 After the first EnumComposer execution generated values will be commented. 
-```
+```C#
      [EnumSqlCnn("(local)", "AdventureWorks2014")]
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
      public enum AddressTypeEnum
@@ -126,7 +126,7 @@ After the first EnumComposer execution generated values will be commented.
      }
 ```
 You can remove comments from all or some values, and subsequent EnumComposer updates will preserve your choice.  
-```
+```C#
      [EnumSqlCnn("(local)", "AdventureWorks2014")]
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
      public enum AddressTypeEnum
