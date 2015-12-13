@@ -1,4 +1,4 @@
-Here is a one-file console application that can be used to demo EnumComposer. It contains empty enumeration 'Weekends' which linked to the 'demo-database' build in Enumeration Composer.  
+Here is a one-file console application that can be used to demo EnumComposer. It contains empty enumeration 'Weekends' which linked to the 'demo-database' build-in in the Enumeration Composer.  
 
 ```C#
 using System;
