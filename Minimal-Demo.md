@@ -1,4 +1,4 @@
-Here is a one-file console application that can be used to demo EnumComposer.
+Here is a one-file console application that can be used to demo EnumComposer. It contains empty enumeration 'Weekends' which linked to the 'demo-database' build in Enumeration Composer.  
 
 ```C#
 using System;
@@ -32,9 +32,9 @@ namespace ConsoleApplication1
     }
 }
 ```
-1). Using Visual Studio 2015, create a new Windows Console Application and replace Program.cs file with the code above. 
+1). Using Visual Studio 2015, create a new Windows Console Application and replace Program.cs file with the code above. Install 'Enum Composer' Visual Studio extension.
 
-2). From the Visual Studio Tools menu, execute 'Run EnumComposer' command. Weekdays enumeration will be updated as shown:
+2). From the Visual Studio Tools menu, execute 'Run EnumComposer' command. Enumeration will be updated as shown:
 ```C#
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
         [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
@@ -56,9 +56,7 @@ namespace ConsoleApplication1
          //Saturday = 7,
          }
 ```
-Values are populated from a small 'database' build in the EnumComposer ("FakeSqlServer"/"FakeDb") for the demo purposes.  
-
-3). Remove comments from some values and delete other values completely. Re-run RunEnumComposer command and observe that deleted values has been restored and commented values remain unchanged.
+3). Remove comments from some values and delete other values completely. Execute RunEnumComposer command again. Deleted values would be restored and commented values remained unchanged.
 
 ```C#
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
@@ -81,10 +79,10 @@ Values are populated from a small 'database' build in the EnumComposer ("FakeSql
          Saturday = 7,
          }
 ```
-4). Replace demo values "FakeSqlServer"/"FakeDb" to you local data source and modify SELECT statement accordingly. Execute RunEnumComposer and populate enumeration with your own data.
+4). Replace demo values "FakeSqlServer"/"FakeDb" to you local data source and modify SELECT statement to some data table. Execute RunEnumComposer and populate enumeration with your own data.
 
 5). Create connection string to your local data source in the App.config (Web.config) file with the name 'EnumComposer'. Delete [EnumSqlCnn()] attribute, and run EnumComposer.
 
 P.S.
-In the real application EnumSqlCnn and EnumSqlSelect attributes can be defined in a separate infrastructure classes. They need to be defined only once per solution.
+In the real application EnumSqlCnn and EnumSqlSelect attributes can be defined in a separate C# classes. They need to be defined once in the solution.
 
