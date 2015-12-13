@@ -8,7 +8,7 @@ Composer can be executed as a [console application](https://github.com/uriah65/E
  
 ## Preparing C# code
 Two 'empty' attributes has to be defined elsewhere in your C# code as follows:  
-```    
+```C#    
     [AttributeUsage(AttributeTargets.Enum)]
     public class EnumSqlCnnAttribute : Attribute
     {
