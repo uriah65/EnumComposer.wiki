@@ -1,6 +1,6 @@
 Here is a one-file console application that can be used to demo EnumComposer.
 
-```
+```C#
 using System;
 namespace ConsoleApplication1
 {
@@ -35,7 +35,7 @@ namespace ConsoleApplication1
 1). Using Visual Studio 2015, create a new Windows Console Application and replace Program.cs file with the code above. 
 
 2). From the Visual Studio Tools menu, execute 'Run EnumComposer' command. Weekdays enumeration will be updated as shown:
-```
+```C#
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
         [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
         public enum Weekdays
@@ -60,7 +60,7 @@ Values are populated from a small 'database' build in the EnumComposer ("FakeSql
 
 3). Remove comments from some values and delete other values completely. Re-run RunEnumComposer command and observe that deleted values has been restored and commented values remain unchanged.
 
-```
+```C#
         [EnumSqlCnn("FakeSqlServer", "FakeDb")]
         [EnumSqlSelect("SELECT id, name, description FROM T_Weekdays")]
         public enum Weekdays
