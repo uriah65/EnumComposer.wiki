@@ -1,6 +1,6 @@
-Connection string to the data source can also be defined in the App.config or Web.config files located in the project or solution folders. 
+Connection string to the data source can also be defined in the App.config or Web.config files located in the solution or project folders. 
 
-Default name of the connection string is the 'EnumComposer', however other names can be used too. Here is an example of configuration file with 3 connection strings.
+By default, connection string name is the 'EnumComposer', but other names can be used too. Here is an example of configuration file with 3 connection strings.
 
 ```XML
 <?xml version="1.0" encoding="utf-8" ?>
@@ -12,7 +12,7 @@ Default name of the connection string is the 'EnumComposer', however other names
   </connectionStrings>
 ...
 ```  
-C# code referencing the above connections
+And here, is the C# code referencing the above connections
 ```C#
      [EnumSqlSelect("SELECT AddressTypeId, Name FROM Person.AddressType")]    
      public enum AddressTypeEnum
