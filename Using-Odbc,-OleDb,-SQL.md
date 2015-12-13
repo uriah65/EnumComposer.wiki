@@ -1,6 +1,6 @@
-EmunComposer can read data from any data sources that supports **OleDb**, **ODBC** or **SQL Server** connectivity, - MS Access, text file, MS Excel spreadsheet, legacy database. To achieve this use marker #OledDb, #ODBC or #SQL as the 1st parameter of the EnumSqlCnn attribute, and a full connection string as the 2nd parameter.
+EmunComposer can read data from any data sources that supports **OleDb**, **ODBC** or **SQL Server** connectivity, - MS Access, text file, MS Excel or a legacy database. To connect, use marker #OledDb, #ODBC or #SQL as the 1st parameter of the EnumSqlCnn attribute, and a full connection string as the 2nd parameter.
  
-Using **OleDb** to read data from MS Access 2013 database
+Here we are using **OleDb** to read data from MS Access 2013 database
 ```C#
 [EnumSqlCnn("#OleDb", @"Provider=Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\Data\AccessTest.accdb;Persist Security Info=False")]
 [EnumSqlSelect("SELECT ProductID, ProductName FROM products")]
@@ -9,7 +9,7 @@ public enum MyTableEnum
 }
 ```
 
-Example of **ODBC** connection to csv text file "C:\Temp\My.txt":
+And here, **ODBC** connection to csv text file "C:\Temp\My.txt":
 ```C#
 [EnumSqlCnn("#ODBC", @"Driver={Microsoft Text Driver (*.txt; *.csv)};Dbq=C:\Temp\";Extensions=asc,csv,tab,txt;Persist Security Info=False")]
 [EnumSqlSelect("SELECT * FROM [MyText.txt]")]
@@ -26,7 +26,7 @@ id, name, description
 5, Azure,  	#F0FFFF	 	Shades	Mix
 ```
 
-Full connection string can be used to access **SQL Server**
+We can user full connection string to access **SQL Server** table
 ```C#
 [EnumSqlCnn("#SQL", "Server=MySqlServer;Database=MyDatabase;Trusted_Connection=True;")]
 [EnumSqlSelect("SELECT id, name FROM T_MyTable")]
@@ -34,7 +34,7 @@ public enum MyTextEnum
 {
 }
 ```
-or a shorter version, for integrated security
+or use integrated security
 ```C#
 [EnumSqlCnn("MySqlServer", "MyDatabase")]
 [EnumSqlSelect("SELECT id, name FROM T_MyTable")]
